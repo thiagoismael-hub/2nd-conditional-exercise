@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Second Conditional Exercise</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap');
+        body {
+            font-family: 'Comic Neue', cursive;
+        }
+        .answer-input {
+            border: 3px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 8px 12px;
+            font-size: 16px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            background: white;
+            min-width: 120px;
+        }
+        .answer-input:focus {
+            outline: none;
+            border-color: #3b82f6;
+            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+        }
+        .sentence-card {
+            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+            border: 3px solid #f59e0b;
+            transition: transform 0.3s ease;
+        }
+        .sentence-card:hover {
+            transform: translateY(-2px);
+        }
+        .reveal-answers {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+        }
+        .answer-revealed {
+            background: linear-gradient(135deg, #ddd6fe 0%, #c4b5fd 100%);
+            border-color: #8b5cf6;
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-blue-400 via-purple-500 to-pink-500 p-6">
+    <div class="max-w-4xl mx-auto">
+        <!-- Header -->
+        <div class="text-center mb-8">
+            <h1 class="text-5xl font-bold text-white mb-4">🌟 Second Conditional Practice 🌟</h1>
+            <p class="text-xl text-white/90 bg-white/20 backdrop-blur-sm rounded-full px-6 py-3 inline-block">
+                Complete the sentences with the correct form!
+            </p>
+        </div>
+
+        <!-- Instructions -->
+        <div class="bg-white rounded-2xl shadow-2xl p-6 mb-8 border-4 border-yellow-400">
+            <div class="flex items-center justify-center mb-4">
+                <span class="text-4xl mr-3">📝</span>
+                <h2 class="text-2xl font-bold text-gray-800">How to do it:</h2>
+            </div>
+            <div class="bg-gradient-to-r from-blue-50 to-purple-50 rounded-xl p-4">
+                <p class="text-lg text-gray-700 text-center">
+                    <strong>Second Conditional:</strong> If + past simple, would + base verb<br>
+                    <span class="text-blue-600">Example: If I <u>had</u> money, I <u>would buy</u> a car.</span>
+                </p>
+            </div>
+        </div>
+
+        <!-- Exercise Sentences -->
+        <div class="space-y-6 mb-8">
+            <!-- Sentence 1 -->
+            <div class="sentence-card rounded-2xl p-6 shadow-xl">
+                <div class="flex items-center mb-4">
+                    <div class="text-6xl mr-4">🏖️</div>
+                    <div class="flex-1">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">1. Beach Dreams</h3>
+                        <p class="text-lg text-gray-700">
+                            I <input type="text" class="answer-input mx-2" data-answer="would swim" placeholder="swim"> 
+                            every day if I <input type="text" class="answer-input mx-2" data-answer="lived" placeholder="live"> 
+                            near the beach.
+                        </p>
+                    </div>
+                </div>
+                <div class="text-center mt-4">
+                    <button class="reveal-btn bg-gradient-to-r from-orange-400 to-red-500 text-white font-bold py-2 px-4 rounded-full shadow-lg hover:scale-105 transition-all duration-300" data-sentence="1">
+                        👁️ Reveal Answer
+                    </button>
+                </div>
+            </div>
+
+            <!-- Sentence 2 -->
+            <div class="sentence-card rounded-2xl p-6 shadow-xl">
+                <div class="flex items-center mb-4">
+                    <div class="text-6xl mr-4">☀️</div>
+                    <div class="flex-1">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">2. Weather Wishes</h3>
+                        <p class="text-lg text-gray-700">
+                            If it <input type="text" class="answer-input mx-2" data-answer="were" placeholder="be"> 
+                            sunny, we <input type="text" class="answer-input mx-2" data-answer="would go" placeholder="go"> 
+                            to the park.
+                        </p>
+                    </div>
+                </div>
+                <div class="text-center mt-4">
+                    <button class="reveal-btn bg-gradient-to-r from-orange-400 to-red-500 text-white font-bold py-2 px-4 rounded-full shadow-lg hover:scale-105 transition-all duration-300" data-sentence="2">
+                        👁️ Reveal Answer
+                    </button>
+                </div>
+            </div>
+
+            <!-- Sentence 3 -->
+            <div class="sentence-card rounded-2xl p-6 shadow-xl">
+                <div class="flex items-center mb-4">
+                    <div class="text-6xl mr-4">💰</div>
+                    <div class="flex-1">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">3. Money Matters</h3>
+                        <p class="text-lg text-gray-700">
+                            We <input type="text" class="answer-input mx-2" data-answer="would travel" placeholder="travel"> 
+                            around the world if we <input type="text" class="answer-input mx-2" data-answer="won" placeholder="win"> 
+                            the lottery.
+                        </p>
+                    </div>
+                </div>
+                <div class="text-center mt-4">
+                    <button class="reveal-btn bg-gradient-to-r from-orange-400 to-red-500 text-white font-bold py-2 px-4 rounded-full shadow-lg hover:scale-105 transition-all duration-300" data-sentence="3">
+                        👁️ Reveal Answer
+                    </button>
+                </div>
+            </div>
+
+            <!-- Sentence 4 -->
+            <div class="sentence-card rounded-2xl p-6 shadow-xl">
+                <div class="flex items-center mb-4">
+                    <div class="text-6xl mr-4">📚</div>
+                    <div class="flex-1">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">4. Study Time</h3>
+                        <p class="text-lg text-gray-700">
+                            If he <input type="text" class="answer-input mx-2" data-answer="didn't study" placeholder="not study"> 
+                            hard, he <input type="text" class="answer-input mx-2" data-answer="wouldn't pass" placeholder="not pass"> 
+                            the test.
+                        </p>
+                    </div>
+                </div>
+                <div class="text-center mt-4">
+                    <button class="reveal-btn bg-gradient-to-r from-orange-400 to-red-500 text-white font-bold py-2 px-4 rounded-full shadow-lg hover:scale-105 transition-all duration-300" data-sentence="4">
+                        👁️ Reveal Answer
+                    </button>
+                </div>
+            </div>
+
+            <!-- Sentence 5 -->
+            <div class="sentence-card rounded-2xl p-6 shadow-xl">
+                <div class="flex items-center mb-4">
+                    <div class="text-6xl mr-4">🐶</div>
+                    <div class="flex-1">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">5. Pet Dreams</h3>
+                        <p class="text-lg text-gray-700">
+                            They <input type="text" class="answer-input mx-2" data-answer="would be" placeholder="be"> 
+                            very happy if they <input type="text" class="answer-input mx-2" data-answer="had" placeholder="have"> 
+                            a dog.
+                        </p>
+                    </div>
+                </div>
+                <div class="text-center mt-4">
+                    <button class="reveal-btn bg-gradient-to-r from-orange-400 to-red-500 text-white font-bold py-2 px-4 rounded-full shadow-lg hover:scale-105 transition-all duration-300" data-sentence="5">
+                        👁️ Reveal Answer
+                    </button>
+                </div>
+            </div>
+        </div>
+
+
+
+
+
+        <!-- Grammar Tip -->
+        <div class="bg-white/10 backdrop-blur-sm rounded-xl p-6 mt-8">
+            <div class="text-center">
+                <h3 class="text-2xl font-bold text-white mb-4">💡 Remember!</h3>
+                <p class="text-white/90 text-lg">
+                    Second conditional talks about imaginary or unlikely situations in the present or future!
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const inputs = document.querySelectorAll('.answer-input');
+        const revealBtns = document.querySelectorAll('.reveal-btn');
+
+        // Individual reveal answer buttons
+        revealBtns.forEach(btn => {
+            btn.addEventListener('click', function() {
+                const sentenceCard = this.closest('.sentence-card');
+                const sentenceInputs = sentenceCard.querySelectorAll('.answer-input');
+                
+                // Show correct answers in the input fields
+                sentenceInputs.forEach(input => {
+                    const correctAnswer = input.dataset.answer;
+                    input.value = correctAnswer;
+                    input.style.backgroundColor = '#dcfce7';
+                    input.style.borderColor = '#16a34a';
+                    input.style.color = '#166534';
+                    input.style.fontWeight = 'bold';
+                    input.readOnly = true;
+                });
+                
+                // Update button
+                this.innerHTML = '✅ Answer Revealed!';
+                this.style.background = 'linear-gradient(135deg, #10b981 0%, #059669 100%)';
+                this.disabled = true;
+            });
+        });
+
+        // Add some interactivity to inputs
+        inputs.forEach(input => {
+            input.addEventListener('focus', function() {
+                this.style.transform = 'scale(1.05)';
+            });
+            
+            input.addEventListener('blur', function() {
+                this.style.transform = 'scale(1)';
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9774ce3140fbdf4a',t:'MTc1NjU2MjMzMi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
